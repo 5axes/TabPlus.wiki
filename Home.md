@@ -2,7 +2,7 @@
 Add element as rounded Tab to limit warping effect in print corner. This plugin is an improved version of my first plugin : [TabAntiWarping](https://github.com/5axes/TabAntiWarping).
 
 
-![Pastille](./images/pastille_anti_wrapping.JPG)
+![Pastille](https://github.com/5axes/TabPlus/blob/main/images/pastille_anti_wrapping.JPG)
 
 Using Helper Disks, which act on the corners of your model to help keep everything pinned down. Once the print is finished, the disks can be cut away pretty easily.
 
@@ -11,7 +11,7 @@ Using Helper Disks, which act on the corners of your model to help keep everythi
 
 The automatic functions of adding and deleting tabs make it easy to create each elements.
 
-![Automatix Function](./images/buttons.png)
+![Automatix Function](https://github.com/5axes/TabPlus/blob/main/images/buttons.png)
 
 ## Installation
 First, make sure your Cura version is  4.4 or newer.
@@ -48,26 +48,26 @@ on Mac: ~/Library/Application Support/cura/[YOUR CURA VERSION]/plugins/TabPlus
 
 Option "Define as Capsule" to create a Capsule style tab. 
 
-![Menu](./images/menu.png)
+![Menu](https://github.com/5axes/TabPlus/blob/main/images/menu.png)
 
 This new design has been integrated following the request of [Reality4DEvolution](https://github.com/Reality4DEvolution) in this post : [Discussion #9](https://github.com/5axes/TabAntiWarping/discussions/9) 
 
 
-![Capsule design](./images/capsule.png)
+![Capsule design](https://github.com/5axes/TabPlus/blob/main/images/capsule.png)
 
 The new design should offer a bevel on the outsite of the tab to be much more easy to remove, as you can get the scraper under it, and start to remove the project much easier.
 
-![Scrapper](./images/test-capsule.jpg)
+![Scrapper](https://github.com/5axes/TabPlus/blob/main/images/test-capsule.jpg)
 
 ## Number of layers
 
 Option "Number of layers" to create tabs with several layers height. 
 
-![Menu](./images/menu.jpg)
+![Menu](https://github.com/5axes/TabPlus/blob/main/images/menu.jpg)
 
 **If the number of layers is bigger than 1, then the **Support Density** is automaticaly set to 100%.**
 
-![Message 100%](./images/message100pc.jpg)
+![Message 100%](https://github.com/5axes/TabPlus/blob/main/images/message100pc.jpg)
 
 ## Automatic Addition
 
@@ -75,13 +75,13 @@ Add automaticaly the tab on the point of the Convex hull representation of the p
 
 The option "Set On Adhesion Area" offer to adds the tabs on the Adhesion Area border.
 
-![Automatix Addition](./images/addition.png)
+![Automatix Addition](https://github.com/5axes/TabPlus/blob/main/imagess/addition.png)
 
 ## Remove All / Last
 
 Button to remove the lasts tab created ( **!but also every element defined as support type** )
 
-![Remove All](./images/remove_all.png)
+![Remove All](https://github.com/5axes/TabPlus/blob/main/images/remove_all.png)
 
 #### YouTube video
 
