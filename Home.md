@@ -1,61 +1,88 @@
+# Tab Anti Warping +
+Add element as rounded Tab to limit warping effect in print corner. This plugin is an improved version of my first plugin : [TabAntiWarping](https://github.com/5axes/TabAntiWarping).
+
+
+![Pastille](./images/pastille_anti_wrapping.JPG)
+
+Using Helper Disks, which act on the corners of your model to help keep everything pinned down. Once the print is finished, the disks can be cut away pretty easily.
+
+
+**Note : Actual solution is limited by the possibility to use just a global : Support X/Y Distance**
+
+The automatic functions of adding and deleting tabs make it easy to create each elements.
+
+![Automatix Function](./images/buttons.png)
+
+## Installation
+First, make sure your Cura version is  4.4 or newer.
+
+Manual Install Download & extract the repository as ZIP or clone it. Copy the files/plugins/TabPlus directory to:
+
+on Windows: [Cura installation folder]/plugins/TabPlus
+
+on Linux: ~/.local/share/cura/[YOUR CURA VERSION]/plugins/TabPlus (e.g. ~/.local/share/cura/4.6/plugins/TabPlus)
+
+on Mac: ~/Library/Application Support/cura/[YOUR CURA VERSION]/plugins/TabPlus
+
+
+## How to use
+
 - Load a model in Cura and select it
-- Click on the "Tab Anti Warping" button on the left toolbar
+- Click on the "Tab Anti Warping" button on the left toolbar  (Shortcut J)
 - Change de value for the tab *Size* in numeric input field in the tool panel if necessary
 
-![option](https://github.com/5axes/TabAntiWarping/blob/master/images/option.jpg)
 
-- Click anywhere on the model to place tab cylinder there
+- Click anywhere on the model to place "Tab Anti Warping" there
 
-- **Clicking existing tab cylinder deletes it**
+- **Clicking existing Tab deletes it**
 
+- **Clicking existing Tab + Ctrl** switch automaticaly to the Translate Tool to modify the position of the "Tab Anti Warping".
 
+* The height of the tabs is automaticaly set to the Initial Layer Height .
 
-* The height of the tab is automaticaly set to the ***Initial Layer Height***
-
+- Change de value for the tab *X/Y Distance* in numeric input field in the tool panel if necessary this value will adjust the distance between the tab treated as support and the model . By keeping enought distance, the tab will be easier to remove. 
 
 >Note: it's easier to add/remove tabs when you are in "Solid View" mode
 
-- **Clicking existing tab cylinder + Ctrl** switch automaticaly to the Translate Tool to modify the position of the element.
-
-
-## X/Y Distance
-
-You can specify a value for the Support X/Y distance in the input field *X/Y distance*. This modification will also update the Support setting **Support X/Y distance**. In this case a message will de displayed to inform the user of this modification :
-![Message](https://github.com/5axes/TabAntiWarping/blob/master/images/message.jpg)
-
-To get the right result you should activate the option **Enable Support Brim** in the Support settings section :
-![Settings](https://github.com/5axes/TabAntiWarping/blob/master/images/settings.jpg)
-
-
-## Number of layer
-
-The option "Number of layer" can be used to create tabs with several layer height. 
-
-![Menu](https://github.com/5axes/TabAntiWarping/blob/master/images/menu.jpg)
-
-
-If the number of layer is bigger than 1, then the **Support Density** is automaticaly set to 100%.
-
-![Message 100%](https://github.com/5axes/TabAntiWarping/blob/master/images/message100pc.jpg)
-
-
 ## Define as Capsule
 
-The option "Define as Capsule" can be set to create a Capsule style tab. 
+Option "Define as Capsule" to create a Capsule style tab. 
 
-![Menu](https://github.com/5axes/TabAntiWarping/blob/master/images/menu.png)
+![Menu](./images/menu.png)
 
-This new design has been integrated following the request of [Reality4DEvolution](https://github.com/Reality4DEvolution) in this post :[https://github.com/5axes/TabAntiWarping/issues/7](https://github.com/5axes/TabAntiWarping/issues/7) 
+This new design has been integrated following the request of [Reality4DEvolution](https://github.com/Reality4DEvolution) in this post : [Discussion #9](https://github.com/5axes/TabAntiWarping/discussions/9) 
 
-![Capsule design](https://github.com/5axes/TabAntiWarping/blob/master/images/capsule.png)
+
+![Capsule design](./images/capsule.png)
 
 The new design should offer a bevel on the outsite of the tab to be much more easy to remove, as you can get the scraper under it, and start to remove the project much easier.
 
-![Scrapper](https://github.com/5axes/TabAntiWarping/blob/master/images/test-capsule.jpg)
+![Scrapper](./images/test-capsule.jpg)
 
+## Number of layers
 
+Option "Number of layers" to create tabs with several layers height. 
 
-# Youtube Video 
+![Menu](./images/menu.jpg)
 
-[![Version 2.5.5](http://img.youtube.com/vi/f2QXBWynIog/0.jpg)](http://www.youtube.com/watch?v=f2QXBWynIog)
+**If the number of layers is bigger than 1, then the **Support Density** is automaticaly set to 100%.**
 
+![Message 100%](./images/message100pc.jpg)
+
+## Automatic Addition
+
+Add automaticaly the tab on the point of the Convex hull representation of the part.
+
+The option "Set On Adhesion Area" offer to adds the tabs on the Adhesion Area border.
+
+![Automatix Addition](./images/addition.png)
+
+## Remove All / Last
+
+Button to remove the lasts tab created ( **!but also every element defined as support type** )
+
+![Remove All](./images/remove_all.png)
+
+#### YouTube video
+
+[![Capsule Style](http://img.youtube.com/vi/H0WI-OIgcFE/0.jpg)](http://www.youtube.com/watch?v=H0WI-OIgcFE)
