@@ -64,7 +64,7 @@ Add automaticaly the tab on the point of the Convex hull representation of the p
 
 The option "Set On Adhesion Area" offer to adds the tabs on the Adhesion Area border.
 
-![Automatix Addition](https://github.com/5axes/TabPlus/blob/main/imagess/addition.png)
+![Automatix Addition](https://github.com/5axes/TabPlus/blob/main/images/addition.png)
 
 ## Remove All / Last
 
