@@ -70,7 +70,7 @@ The option "Set On Adhesion Area" offer to adds the tabs on the Adhesion Area bo
 
 This option allows you to add automaticaly the tab on the border defined as Adhesion Area. This area is defined around the part at a distance corresponding to the distance of the skirt or the border.
 
-![Adhesion Area](https://github.com/5axes/TabPlus/blob/main/images/Adhesion_Area.png)
+![Adhesion Area](https://github.com/5axes/TabPlus/blob/main/images/AdhesionArea.png)
 
 ## Remove All / Last
 
