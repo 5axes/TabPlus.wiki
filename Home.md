@@ -72,6 +72,11 @@ This option allows you to add automaticaly the tab on the border defined as Adhe
 
 ![Adhesion Area](https://github.com/5axes/TabPlus/blob/main/images/AdhesionArea.png)
 
+This option should allow the addition of tabs around the part associated with a border. This can strengthen the adhesion of the part in the case of severe delamination of the first layers.
+
+![Adhesion Area Sample Result](https://github.com/5axes/TabPlus/blob/main/images/SampleAdhesionArea.png)
+
+
 ## Remove All / Last
 
 Button to remove the lasts tab created 
