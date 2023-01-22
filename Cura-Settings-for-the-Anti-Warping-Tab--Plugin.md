@@ -2,6 +2,8 @@ The goal of this plugin is to create a tab geometry that helps to prevent warpin
 
 When using the Tab Anti-Warping Plus plugin, users have to adjust various settings in Cura such as the **Support Density**, **Support Wall Line Count**, and **Enable Support Brim**. These settings control the amount of support material generated for the print, the number of lines of support material and creating a brim around the base of the print.
 
+### Support Density
+
 One of the key settings to consider when using the Tab Anti Warping plugin is the **Support Density**. This setting controls the amount of support material that is generated for the print. If you have multiple layers in your print, it is recommended to use a Support density of 100% to ensure that there is a solid layer of support material. This will help to prevent warping and improve the adhesion of the first layer.
 
 ![Tab with height >1 and Support Density 20%](https://github.com/5axes/TabPlus/blob/main/images/support20pc.png)
@@ -12,12 +14,15 @@ Tab with height >1 and Support Density 20%
 
 Tab with height >1 and Support Density 100%
 
+### Support Wall Line Count
+
 Another solution to getting a solid support is to use the "**Support Wall Line Count**" setting. This setting controls the number of lines of support material that are generated for the print. To get a solid support, you should set the "Support Wall Line Count" to the tab radius divided by the line width. This will help to ensure that there is a solid layer of support material.
 
 ![Tab with Support Diameter 10 Wall Line Count = 6](https://github.com/5axes/TabPlus/blob/main/images/support_wall_line_count_6.png)
 
 Tab with Support Diameter 10 Wall Line Count = 6
 
+### Enable Support Brim
 
 Finally, you can use the "Enable Support Brim" setting to produce a solid layer. This setting will create a brim around the base of the print, which can help to improve the adhesion of the first layer and prevent warping.
 
