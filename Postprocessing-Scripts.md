@@ -1,6 +1,6 @@
 Postprocessing scripts included with this plugin : 
 
-[MultiBrim.py](https://github.com/5axes/TabPlus/blob/main/resources/scripts/MultiBrim.py)
+[MultiBrim.py](https://github.com/5axes/TabPlus/blob/main/scripts/MultiBrim.py)
 ----
 
 Script cura to duplicate the initial Brim/skirt to obtain a thick Brim. 
@@ -21,7 +21,7 @@ Different tests made with the current release (V1.6)
 
 ![MultiBrim test](https://github.com/5axes/TabPlus/blob/main/images/multilayerbrim.svg)
 
-[FastFirstInfill.py](https://github.com/5axes/TabPlus/blob/main/resources/scripts/FastFirstInfill.py)
+[FastFirstInfill.py](https://github.com/5axes/TabPlus/blob/main/scripts/FastFirstInfill.py)
 ----
 
 Script cura to set a higher filling speed for the first layer.
@@ -39,7 +39,7 @@ First layer speed after modification with the script.
 	
 ![First layer speed after modification](https://github.com/5axes/TabPlus/blob/main/images/result.png)
 
-[ReduceZBrim.py](https://github.com/5axes/TabPlus/blob/main/resources/scripts/ReduceZBrim.py)
+[ReduceZBrim.py](https://github.com/5axes/TabPlus/blob/main/scripts/ReduceZBrim.py)
 ----
 
 Reduce the Z height of the brim ( And also reduce the Flow using the [M221 Command](https://marlinfw.org/docs/gcode/M221.html) )
